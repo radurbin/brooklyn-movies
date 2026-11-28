@@ -1,3 +1,50 @@
+## 2026-11-28 05:20 PM EST
+
+**Showtime changes:**
+- Ebenezer
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T09:15:00 (Open Caption)
+- Bitter Christmas
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T10:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T13:15:00 (Open Caption)
+- You Can See Everything
+  - − BAM Rose Cinemas @ 2026-11-28T13:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-28T16:30:00 (Standard)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T11:00:00 (Open Caption)
+  - − BAM Rose Cinemas @ 2026-11-28T13:20:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-28T16:15:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T12:15:00 (Standard)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T11:15:00 (Open Caption)
+  - − BAM Rose Cinemas @ 2026-11-28T13:10:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-28T16:00:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T09:00:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T12:00:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T13:00:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T09:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T09:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T10:15:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T11:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T13:00:00 (Standard)
+- Elsinore
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T10:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T13:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-28T13:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-28T16:30:00 (Standard)
+- Wild Horse Nine
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T11:15:00 (Open Caption)
+  - − BAM Rose Cinemas @ 2026-11-28T13:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-28T16:20:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T09:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-28T12:30:00 (Standard)
+- Minotaur
+  - − BAM Rose Cinemas @ 2026-11-28T13:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-28T15:45:00 (Standard)
+
 ## 2026-11-28 07:38 AM EST
 
 **Movies removed:**
