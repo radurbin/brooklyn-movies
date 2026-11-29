@@ -1,3 +1,54 @@
+## 2026-11-29 05:25 PM EST
+
+**Movies removed:**
+- Batman Returns
+
+**Showtime changes:**
+- Ebenezer
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T09:15:00 (Standard)
+- You Can See Everything
+  - − BAM Rose Cinemas @ 2026-11-29T13:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T14:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T16:30:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T12:15:00 (Open Caption)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T11:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T13:20:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T16:15:00 (Standard)
+- Elsinore
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T10:30:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T13:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T13:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T16:30:00 (Standard)
+- Bitter Christmas
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T10:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T13:15:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T09:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T09:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T10:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T13:00:00 (Standard)
+- Wild Horse Nine
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T10:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T13:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T16:20:00 (Standard)
+- Minotaur
+  - − BAM Rose Cinemas @ 2026-11-29T13:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T15:45:00 (Standard)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T11:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T13:10:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-11-29T16:00:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T09:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T09:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T12:00:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T12:30:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T09:00:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-29T13:00:00 (Standard)
+
 ## 2026-11-29 07:52 AM EST
 
 **Showtime changes:**
