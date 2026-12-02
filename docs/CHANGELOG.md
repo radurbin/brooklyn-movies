@@ -1,3 +1,98 @@
+## 2026-12-02 02:28 AM EST
+
+**Movies added:**
+- All of a Sudden
+- BLACK PHONE 2
+- Minotaur
+
+**Movies removed:**
+- Minotaur
+- The History of Concrete
+- Zodiac (2007)
+
+**Showtime changes:**
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T22:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T12:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T15:40:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T16:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T18:20:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T19:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T21:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T22:45:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T22:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T15:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T18:30:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T22:00:00 (Standard)
+- Godzilla Minus Zero
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T14:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T22:30:00 (Standard)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T19:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T23:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T13:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T16:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T16:30:00 (Open Caption)
+  - − BAM Rose Cinemas @ 2026-12-01T18:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T19:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T21:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T23:00:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T21:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T22:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T11:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T11:45:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T12:45:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T15:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T18:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T21:45:00 (Standard)
+- Bitter Christmas
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T22:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T11:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T14:30:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T18:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T22:15:00 (Standard)
+- Mystery Transmission
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T21:30:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T21:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T12:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T14:45:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T15:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T18:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T21:15:00 (Standard)
+- Ebenezer
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T12:15:00 (Open Caption)
+- Wild Horse Nine
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T11:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T15:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T18:10:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T20:50:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T20:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T22:00:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T11:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T12:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T14:00:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T15:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T16:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T18:00:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T19:20:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T20:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T22:00:00 (HDR by Barco)
+- You Can See Everything
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T18:15:00 (Open Caption)
+- Elsinore
+  - − Alamo Drafthouse Brooklyn @ 2026-11-30T22:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T12:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T15:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T16:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T18:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T19:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-01T21:10:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-01T22:15:00 (Open Caption)
+
 ## 2026-12-01 01:22 AM EST
 
 **Movies added:**
