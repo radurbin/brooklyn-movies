@@ -1,3 +1,17 @@
+## 2026-12-04 01:37 PM EST
+
+**Showtime changes:**
+- Elsinore
+  - − BAM Rose Cinemas @ 2026-12-04T13:10:00 (Standard)
+- Minotaur
+  - − BAM Rose Cinemas @ 2026-12-04T13:00:00 (Standard)
+- You Can See Everything
+  - − BAM Rose Cinemas @ 2026-12-04T13:00:00 (Standard)
+- Wild Horse Nine
+  - − BAM Rose Cinemas @ 2026-12-04T13:30:00 (Standard)
+- Paper Tiger
+  - − BAM Rose Cinemas @ 2026-12-04T13:20:00 (Standard)
+
 ## 2026-12-04 03:50 AM EST
 
 **Movies added:**
