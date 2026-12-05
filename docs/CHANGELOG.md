@@ -1,3 +1,55 @@
+## 2026-12-04 10:16 PM EST
+
+**Movies added:**
+- The Green Knight
+
+**Showtime changes:**
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T13:00:00 (Standard)
+- Violent Night 2
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T11:30:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T10:45:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T12:45:00 (Standard)
+- Wild Horse Nine
+  - − BAM Rose Cinemas @ 2026-12-04T16:10:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T18:50:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T21:20:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T12:15:00 (Standard)
+- Elsinore
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T12:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T15:50:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T18:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T21:10:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T12:00:00 (Standard)
+- Behemoth!
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T11:45:00 (Standard)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T12:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T13:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T16:20:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T19:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T21:30:00 (Standard)
+- The Odyssey
+  - − Alamo Drafthouse Brooklyn @ 2026-12-16T14:00:00 (HDR by Barco)
+- Minotaur
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T11:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T15:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T18:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T21:15:00 (Standard)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T13:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T16:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T18:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T21:30:00 (Standard)
+- You Can See Everything
+  - − BAM Rose Cinemas @ 2026-12-04T16:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-04T20:00:00 (Standard)
+- Bitter Christmas
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T11:00:00 (Standard)
+
 ## 2026-12-04 01:37 PM EST
 
 **Showtime changes:**
