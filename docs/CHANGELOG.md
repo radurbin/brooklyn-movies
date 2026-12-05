@@ -1,3 +1,80 @@
+## 2026-12-05 07:51 AM EST
+
+**Showtime changes:**
+- Elsinore
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T15:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T18:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T21:45:00 (Open Caption)
+- Minotaur
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T14:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T18:00:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T21:05:00 (Standard)
+- Avengers: Doomsday
+  - + Alamo Drafthouse Brooklyn @ 2026-12-18T09:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-18T13:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-18T17:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-18T21:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-19T08:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-19T12:45:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-19T16:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-19T20:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-20T09:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-20T13:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-20T17:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-20T21:00:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-21T10:30:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-21T14:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-21T18:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-21T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-22T10:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-22T14:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-22T18:30:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-22T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T09:00:00 (HDR by Barco)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T10:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T13:00:00 (HDR by Barco)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T14:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T17:00:00 (HDR by Barco)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T18:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T21:00:00 (HDR by Barco)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-23T22:15:00 (Standard)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T16:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T19:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T22:45:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T15:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T19:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T22:00:00 (Standard)
+- Behemoth!
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T15:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T18:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T22:15:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T14:30:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T15:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T17:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T17:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T19:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T20:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T21:45:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T15:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T19:00:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T22:30:00 (Standard)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T16:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T19:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T22:30:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T16:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T18:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T21:30:00 (Standard)
+- Violent Night 2
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T14:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T18:15:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-04T21:15:00 (HDR by Barco)
+
 ## 2026-12-04 10:16 PM EST
 
 **Movies added:**
