@@ -1,3 +1,47 @@
+## 2026-12-06 05:34 PM EST
+
+**Showtime changes:**
+- Bitter Christmas
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T11:00:00 (Open Caption)
+- Minotaur
+  - − BAM Rose Cinemas @ 2026-12-06T13:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T14:15:00 (Open Caption)
+  - − BAM Rose Cinemas @ 2026-12-06T15:45:00 (Standard)
+- Behemoth!
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T11:45:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T10:45:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T13:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T14:30:00 (HDR by Barco)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T12:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-06T13:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-06T16:20:00 (Standard)
+- You Can See Everything
+  - − BAM Rose Cinemas @ 2026-12-06T13:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-06T16:30:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T12:45:00 (Standard)
+- Elsinore
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T12:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-06T13:10:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-06T15:50:00 (Standard)
+- Wild Horse Nine
+  - − BAM Rose Cinemas @ 2026-12-06T13:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-06T16:10:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T12:15:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T12:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T15:00:00 (Standard)
+- Violent Night 2
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T11:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T14:45:00 (Standard)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-12-06T12:30:00 (Open Caption)
+  - − BAM Rose Cinemas @ 2026-12-06T13:20:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-06T16:15:00 (Standard)
+
 ## 2026-12-06 07:49 AM EST
 
 **Movies added:**
