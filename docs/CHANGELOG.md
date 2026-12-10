@@ -1,3 +1,130 @@
+## 2026-12-09 07:31 PM EST
+
+**Movies added:**
+- 48 Hrs.
+- Alien
+- Extreme Prejudice
+- Hard Times
+- Johnny Handsome
+- Red Heat
+- Southern Comfort
+- Streets of Fire
+- The Driver
+- The Getaway (1972)
+- The Long Riders
+- The Warriors
+- Trespass (1992)
+
+**Movies removed:**
+- Bitter Christmas
+
+**Showtime changes:**
+- Wild Horse Nine
+  - − BAM Rose Cinemas @ 2026-12-09T16:10:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T18:50:00 (Standard)
+- Minotaur
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T14:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T15:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T18:30:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T11:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T11:30:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T14:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T15:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T15:30:00 (HDR by Barco)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T12:00:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T15:00:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T11:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T12:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T16:00:00 (Standard)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T12:30:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T15:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T16:20:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T19:00:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T12:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T15:30:00 (Standard)
+- Behemoth!
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T11:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T15:00:00 (Standard)
+- You Can See Everything
+  - − BAM Rose Cinemas @ 2026-12-09T15:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T19:15:00 (Standard)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T13:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T16:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T16:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T18:45:00 (Standard)
+- Violent Night 2
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T12:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T15:45:00 (Standard)
+- Elsinore
+  - + BAM Rose Cinemas @ 2026-12-14T19:20:00 (Standard)
+  - + BAM Rose Cinemas @ 2026-12-15T19:20:00 (Standard)
+  - + BAM Rose Cinemas @ 2026-12-16T19:20:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T11:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T14:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T15:50:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T18:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-14T19:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-15T19:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-16T19:00:00 (Standard)
+- The Debut
+  - + Alamo Drafthouse Brooklyn @ 2026-12-24T13:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-24T16:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-24T19:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-25T09:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-25T11:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-25T15:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-25T15:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-25T18:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-25T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-26T09:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-26T11:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-26T15:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-26T15:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-26T18:45:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-26T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-27T09:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-27T11:15:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-27T15:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-27T15:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-27T18:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-27T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-28T09:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-28T11:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-28T15:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-28T18:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-28T22:15:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-29T09:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-29T11:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-29T15:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-29T18:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-29T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-30T09:15:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-30T11:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-30T15:00:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-30T15:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-30T18:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2026-12-30T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-01T12:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-01T16:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-01T18:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-01T21:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-02T09:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-02T11:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-02T15:30:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-02T18:45:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-02T22:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-03T09:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-03T11:15:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-03T15:30:00 (Standard)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-03T18:45:00 (Open Caption)
+  - + Alamo Drafthouse Brooklyn @ 2027-01-03T22:15:00 (Standard)
+
 ## 2026-12-09 01:19 AM EST
 
 **Movies added:**
