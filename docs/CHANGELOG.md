@@ -1,3 +1,48 @@
+## 2026-12-10 02:09 PM EST
+
+**Movies removed:**
+- Thank God It's Friday
+- The Departed
+
+**Showtime changes:**
+- Violent Night 2
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T19:30:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T22:45:00 (HDR by Barco)
+- Behemoth!
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T18:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T22:30:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T19:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T22:45:00 (Open Caption)
+- Paper Tiger
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T19:45:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T21:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T23:00:00 (Standard)
+- Elsinore
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T18:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T21:10:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T21:20:00 (Standard)
+- Wild Horse Nine
+  - − BAM Rose Cinemas @ 2026-12-09T21:20:00 (Standard)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T19:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T21:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T22:15:00 (Standard)
+- Minotaur
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T18:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-09T21:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T21:30:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T18:00:00 (Open Caption)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T21:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T22:15:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T18:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T22:00:00 (Standard)
+- I Play Rocky
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T19:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-09T22:30:00 (Standard)
+
 ## 2026-12-09 07:31 PM EST
 
 **Movies added:**
