@@ -1,3 +1,85 @@
+## 2026-12-12 02:59 AM EST
+
+**Movies added:**
+- SEGA's Stranger Than Heaven
+
+**Showtime changes:**
+- All of a Sudden
+  - − BAM Rose Cinemas @ 2026-12-11T13:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T15:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T19:20:00 (Standard)
+- Violent Night 2
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T12:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T16:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T19:15:00 (Open Caption)
+- Paper Tiger
+  - − BAM Rose Cinemas @ 2026-12-11T13:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T16:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T18:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T18:45:00 (Standard)
+- Godzilla Minus Zero/Minus Color
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T12:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T19:15:00 (Standard)
+- Behemoth!
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T11:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T14:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T18:30:00 (Standard)
+- Wild Horse Nine
+  - − BAM Rose Cinemas @ 2026-12-11T13:20:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T16:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T18:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T21:10:00 (Standard)
+- Club Kid
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T12:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T13:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T15:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T16:15:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T18:50:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T19:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T21:20:00 (Standard)
+- The Hunger Games: Sunrise on the Reaping
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T10:30:00 (HDR by Barco)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T11:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T13:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T16:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T17:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T20:00:00 (Standard)
+- Elsinore
+  - − BAM Rose Cinemas @ 2026-12-11T13:10:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T15:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T16:40:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T19:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T21:30:00 (Standard)
+- Hexed
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T12:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T15:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T18:15:00 (Standard)
+- The Holiday 20th Anniversary
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T12:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T15:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T16:30:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T19:45:00 (Standard)
+- Minotaur
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T11:30:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T15:50:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T21:15:00 (Standard)
+- The Odyssey
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T11:00:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T18:00:00 (HDR by Barco)
+- Josephine
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T16:15:00 (Standard)
+- Project Hail Mary
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T14:15:00 (HDR by Barco)
+- Eyes Wide Shut
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T19:30:00 (Standard)
+- You Can See Everything
+  - − BAM Rose Cinemas @ 2026-12-11T13:00:00 (Standard)
+  - − BAM Rose Cinemas @ 2026-12-11T19:15:00 (Standard)
+- Focker In-Law
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T12:15:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T15:45:00 (Standard)
+  - − Alamo Drafthouse Brooklyn @ 2026-12-11T18:45:00 (Standard)
+
 ## 2026-12-11 06:20 AM EST
 
 **Movies removed:**
